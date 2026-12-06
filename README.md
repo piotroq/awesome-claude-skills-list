@@ -124,6 +124,7 @@ Skills for working with complex file formats:
 | **[claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills)** | Comprehensive collection of ready-to-use scientific skills, including working with specialized scientific libraries and databases                         |
 | **[web-asset-generator](https://github.com/alonw0/web-asset-generator)**               | Generates web assets like favicons, app icons, and social media images                                                                                    |
 | **[loki-mode](https://github.com/asklokesh/claudeskill-loki-mode)**                    | Multi-agent autonomous startup system - orchestrates 37 AI agents across 6 swarms to build, deploy, and operate a complete startup from PRD to revenue    |
+| **[better-prompt](https://github.com/giuliocsr/better-prompt)** | Rewrites a rough prompt into a precise, context-aware task spec (constraint ledger, success criteria, MCP tool routing) and runs it; reproducible A/B benchmark: 10.5% -> 1.3% execution faults |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
